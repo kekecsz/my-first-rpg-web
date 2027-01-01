@@ -11,7 +11,7 @@ The game's own work is licensed under [CC BY-SA 4.0](licences/CC-BY-SA-4.0.txt).
 The material below is not covered by that licence. It stays under its creators' terms,
 and the artwork may not be extracted and redistributed.
 
-- [Tiny Swords](https://pixelfrog-assets.itch.io/tiny-swords) by Pixel Frog
+- [Tiny Swords](https://pixelfrog-assets.itch.io/tiny-swords) by Pixel Frog (the boss knight is modified with AI)
 - [Pixel Crawler](https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites) by Anokolisa (modified)
 - [Top-Down Adventurer Character](https://xzany.itch.io/top-down-adventurer-character) by xzany (modified)
 - [Cute Monster Enemy - Zombie](https://segel2d.itch.io/cm-zombie) by Segel2D (modified with AI, used with permission)
